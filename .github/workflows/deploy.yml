@@ -32,7 +32,7 @@ jobs:
       - name: Build static export
         env:
           NEXT_STATIC_EXPORT: "1"
-        run: npm run build
+        run: bash scripts/build-static.sh
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
